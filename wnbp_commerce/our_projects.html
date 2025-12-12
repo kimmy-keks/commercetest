@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo" >Commerce & Industry Division </div>
+            <button class="hamburger" id="hamburger-button" aria-label="Toggle Menu" aria-expanded="false">
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+                <span class="hamburger-bar"></span>
+            </button>
+            <ul id="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="About.html">About</a></li>
+                <li><a href="our_services.html">Services</a></li>
+                <li><a href="#">Projects</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="hero" class="hero-section">
+        <div class="hero-content">
+            <h1>Our Projects</h1>
+            <p>"It takes not one but two people to move a couch"</p>
+            <a href="#recommendations" class="cta-button">CONTACT US</a>
+        </div>
+        <div class="hero-background-animation"></div>
+    </section>
+
+    <section id="about" class="content-section">
+        <h2>Our Philosophy</h2>
+        <p>At Verdant Glow Spa, we believe in the power of nature. We exclusively use high-quality organic and herbal ingredients, free from harsh chemicals, to nourish your skin and soul. Experience beauty care that's kind to you and the planet.</p>
+        </section>
+
+    <section id="services" class="content-section textured-bg">
+        <h2>Our Treatments</h2>
+        <div class="service-grid">
+            <div class="service-item">
+                <img src="images/organic-facial.jpg" alt="Organic Facial"> <h3>Organic Facials</h3>
+                <p>Customized facials using plant-based cleansers, serums, and masks to target your specific skin needs.</p>
+            </div>
+            <div class="service-item">
+                <img src="images/herbal-body-wraps.jpg" alt="Herbal Body Wrap"> <h3>Herbal Body Wraps</h3>
+                <p>Detoxify and hydrate your skin with warming herbal infusions and natural clays.</p>
+            </div>
+            <div class="service-item">
+                <img src="images/Aromatherapy-Massage.jpg" alt="Aromatherapy Massage"> <h3>Aromatherapy Massage</h3>
+                <p>Relaxing massage enhanced with pure essential oils to soothe muscles and calm the mind.</p>
+            </div>
+            </div>
+         <a href="#contact" class="cta-button secondary">Book Now</a>
+    </section>
+
+    
+        <section id="results" class="content-section">
+            <h2>Real Results</h2>
+            <p id="desc">See the difference nature makes. Drag the line to compare. (Example: Hydrating Herbal Facial)</p>
+            <div class="comparison-slider" id="comparison-slider">
+                <figure class="comparison-figure before">
+                    <img src="images/before.jpg" alt="Skincare Before"> <figcaption>Before</figcaption>
+                </figure>
+                <figure class="comparison-figure after">
+                    <img src="images/after.jpg" alt="Skincare After"> <figcaption>After</figcaption>
+                </figure>
+                <div class="comparison-handle" id="comparison-handle">
+                    <div class="handle-line"></div>
+                    <div class="handle-arrows"></div> <div class="handle-line"></div>
+                </div>
+            </div>
+            </section>
+
+    <section id="recommendations" class="content-section textured-bg">
+        <h2>Personalized Skincare Quiz</h2>
+        <p>Answer a few questions to get a personalized treatment suggestion (Note: This is a simplified recommendation).</p>
+        <form id="recommendation-form">
+            <div class="form-group">
+                <label for="skin-type">1. What is your skin type?</label>
+                <select id="skin-type" name="skin-type" required>
+                    <option value="">-- Select --</option>
+                    <option value="oily">Oily</option>
+                    <option value="dry">Dry</option>
+                    <option value="combination">Combination</option>
+                    <option value="normal">Normal</option>
+                    <option value="sensitive">Sensitive</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label for="skin-concern">2. What is your primary concern?</label>
+                <select id="skin-concern" name="skin-concern" required>
+                    <option value="">-- Select --</option>
+                    <option value="acne">Acne / Breakouts</option>
+                    <option value="aging">Aging / Fine Lines</option>
+                    <option value="pigmentation">Pigmentation / Sun Spots</option>
+                    <option value="redness">Redness / Rosacea</option>
+                    <option value="dryness">Dryness / Dehydration</option>
+                    <option value="dullness">Dullness / Lack of Glow</option>
+                </select>
+            </div>
+             <div class="form-group">
+                <label for="desired-outcome">3. What is your desired outcome?</label>
+                <select id="desired-outcome" name="desired-outcome" required>
+                    <option value="">-- Select --</option>
+                    <option value="hydration">Deep Hydration</option>
+                    <option value="brightening">Brightening & Glow</option>
+                    <option value="anti-aging">Anti-Aging Support</option>
+                    <option value="clearing">Clearing & Balancing</option>
+                    <option value="soothing">Soothing & Calming</option>
+                </select>
+            </div>
+            <button type="submit" class="cta-button">Get Recommendation</button>
+        </form>
+        <div id="recommendation-result" class="recommendation-result">
+            </div>
+    </section>
+
+     <section id="contact" class="content-section">
+        <h2>Contact Us & Booking</h2>
+        <p>Ready to glow? Reach out to schedule your appointment.</p>
+        <div class="contact-info">
+            <p><strong>Address:</strong> 123 Nature Lane, Wellness City, WC 45678</p>
+            <p><strong>Phone:</strong> (555) 123-4567</p>
+            <p><strong>Email:</strong> info@verdantglowspa.com</p>
+            <p><strong>Hours:</strong> Tue-Sat: 10:00 AM - 6:00 PM</p>
+            </div>
+        </section>
+
+
+    <div id="chatbot-button" class="chatbot-button">
+        ?
+    </div>
+
+    <div id="chatbot-popup" class="chatbot-popup">
+        <div class="chatbot-header">
+            <span>Quick Help</span>
+            <button id="close-chatbot" class="close-chatbot">&times;</button>
+        </div>
+        <div class="chatbot-body">
+            <p><strong>Q: What are your hours?</strong><br>A: We are open Tuesday to Saturday, 10:00 AM - 6:00 PM.</p>
+            <p><strong>Q: Where are you located?</strong><br>A: 123 Nature Lane, Wellness City.</p>
+            <p><strong>Q: Do you use natural products?</strong><br>A: Yes! We exclusively use organic and herbal ingredients.</p>
+            <p><strong>Q: How can I book?</strong><br>A: Please call us at (555) 123-4567 or use the booking link (if provided) in the Contact section.</p>
+             </div>
+    </div>
+
+    <footer>
+        <p>&copy; <span id="current-year"></span> Verdant Glow Spa. All rights reserved.</p>
+        </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
